@@ -1,5 +1,3 @@
-# Features
-
 ## Create an empty database or filled by demo data
 ## Explore database with featured dialogs
 ## Assisted procedures to import data from external sources
