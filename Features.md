@@ -1,6 +1,6 @@
 ## Create an empty database or filled by demo data
-IdragraTools can make a new empty database, a database with parameters and finally a database for demonstration.
-![Create a new database](https://github.com/rita-tools/docs/blob/46e9e4229b45ce6fd286def506036a894c18259c/idragratools_img/create_database.gif)
+IdragraTools can make a new empty database, a database with parameters and finally a database for demonstration.  
+![Create a new database](https://github.com/rita-tools/docs/blob/46e9e4229b45ce6fd286def506036a894c18259c/idragratools_img/create_database.gif)  
 ## Explore database with featured dialogs
 IdragraTools enhances the user experience with QGIS with custom layer forms
 ## Assisted procedures to import data from external sources
