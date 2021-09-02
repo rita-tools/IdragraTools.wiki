@@ -2,7 +2,8 @@
 IdragraTools can make a new empty database, a database with parameters and finally a database for demonstration.  
 ![Create a new database](https://github.com/rita-tools/docs/blob/46e9e4229b45ce6fd286def506036a894c18259c/idragratools_img/create_database.gif)  
 ## Explore database with featured dialogs
-IdragraTools enhances the user experience with QGIS with custom layer forms
+IdragraTools enhances the user experience with QGIS with custom layer forms  
+![Featured dialog](https://github.com/rita-tools/docs/blob/3b34777a4a20624f55d93b1a8fa5500af99eaa12/idragratools_img/featured_dialogs.gif)  
 ## Assisted procedures to import data from external sources
 Data can be imported in the database from external source and compatible GIS format
 ## Assisted procedures to setup and create a simulation dataset
