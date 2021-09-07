@@ -8,6 +8,7 @@ IdragraTools enhances the user experience with QGIS with custom layer forms
 Data can be imported in the database from external source and compatible GIS format
 ## Assisted procedures to setup and create a simulation dataset
 All the steps to prepare the data necessary to Idragra are accessible from the menu.
+![All Idragra steps](https://github.com/rita-tools/docs/blob/4cf320e43866848af42b8fd81ff523aac3341d33/idragratools_img/menu_idragra.gif)
 ## Run Cropcoef and Idragra model internally
 The simulation can be run directly by the user interface.
 ![Run all](https://github.com/rita-tools/docs/blob/6f78c9e51d15140dc9185ebbd5e0e9dd19388075/idragratools_img/idragra_runall.gif)
