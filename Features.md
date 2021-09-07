@@ -10,6 +10,7 @@ Data can be imported in the database from external source and compatible GIS for
 All the steps to prepare the data necessary to Idragra are accessible from the menu.
 ## Run Cropcoef and Idragra model internally
 The simulation can be run directly by the user interface.
+![Run all](https://github.com/rita-tools/docs/blob/6f78c9e51d15140dc9185ebbd5e0e9dd19388075/idragratools_img/idragra_runall.gif)
 ## Make statistics and other aggregation functions from results
 Functions to create reporting maps are also available.   
 ## Processing algorithms for advanced users
