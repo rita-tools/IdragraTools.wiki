@@ -1,7 +1,7 @@
 Idragratools is a QGIS plugin developed with the idea of ​​helping the user in the preparation of the input data of the IdrAgra model.  
 
 ## System requirements
-At the moment, IdragraTools is developed and tested under **MS Windows and QGIS 3.16**.  
+At the moment, IdragraTools is developed and tested under **MS Windows and QGIS 3.18**.  
 
 ## Latest release installation notes
 End-users are encouraged to install this version.
