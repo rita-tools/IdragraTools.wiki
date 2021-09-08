@@ -3,7 +3,17 @@ Idragratools is a QGIS plugin developed with the idea of ​​helping the user 
 ## System requirements
 At the moment, IdragraTools is developed and tested under **MS Windows and QGIS 3.16**.  
 
-## Installation notes
+## Latest release installation notes
+End-users are encouraged to install this version.
+To install IdragraTools, please follow the steps below.
+1. Download the latest release as zip file from the [repository](https://github.com/rita-tools/releases/tree/main/IdragraTools_releases)
+2. Run QGIS
+3. Under Plugins --> Manage and Install Plugins... --> Install from ZIP
+4. Select the dowloaded zip file and press _Install Plugin_ button
+5. Wait few seconds ...
+6. The plugin should be successfully installed and ready to run!
+
+## Latest code installation notes
 To install IdragraTools, please follow the steps below.
 1. Close QGIS
 2. Download the latest release as zip file
